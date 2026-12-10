@@ -13,7 +13,7 @@
 </p>
 
 ## 📖 About Me
-- 🎓 3rd Year Student @ **Faculty of Computer & Information Systems, Ain Shams University (2023–2027)**
+- 🎓 4th Year Student @ **Faculty of Computer & Information Systems, Ain Shams University (2023–2027)**
 - 🔭 Passionate about **Web Development & Cyber Security**
 - 🌱 Currently building experience in **Node.js, React & Network Penetration Testing**
 - 💡 Familiar with backend concepts and enjoy building web applications with JavaScript
